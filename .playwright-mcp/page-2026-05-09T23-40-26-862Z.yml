@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e50]
+  - generic [ref=e70]:
+    - generic [ref=e72]:
+      - heading "React Component Generator" [level=1] [ref=e74]
+      - generic [ref=e76]:
+        - generic [ref=e82]:
+          - generic [ref=e117]:
+            - generic [ref=e120]: Create a user profile card with avatar, name, title, bio, and social media links
+            - img [ref=e123]
+          - generic [ref=e126]:
+            - img [ref=e129]
+            - generic [ref=e134]:
+              - paragraph [ref=e136]: This is a static response. You can place an Anthropic API key in the .env file to use the Anthropic API for component generation. Let me create an App.jsx file to display the component.
+              - separator [ref=e137]
+              - paragraph [ref=e139]: I'll create a Card component for you.
+              - separator [ref=e140]
+              - paragraph [ref=e142]: Now let me enhance the component with better styling.
+              - separator [ref=e143]
+              - generic [ref=e144]:
+                - paragraph [ref=e145]: "Perfect! I've created:"
+                - list [ref=e146]:
+                  - listitem [ref=e147]:
+                    - strong [ref=e148]: Card.jsx
+                    - text: "- A fully"
+        - generic [ref=e90]:
+          - textbox "Describe the React component you want to create..." [disabled] [ref=e91]
+          - button [disabled] [ref=e92]:
+            - img [ref=e93]
+    - separator [ref=e96]
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - tablist [ref=e101]:
+          - tab "Preview" [selected] [ref=e102]
+          - tab "Code" [ref=e103]
+        - generic [ref=e104]:
+          - button "Sign In" [ref=e105]
+          - button "Sign Up" [ref=e106]
+      - iframe [ref=e149]:
+        - generic [ref=f3e6]:
+          - heading "Amazing Product" [level=3] [ref=f3e7]
+          - paragraph [ref=f3e8]: This is a fantastic product that will change your life. Experience the difference today!
+          - button "Learn More" [ref=f3e10] [cursor=pointer]

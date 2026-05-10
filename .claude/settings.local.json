@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp_playright",
+      "Bash(npx vitest *)",
+      "Bash(npm audit *)",
+      "Bash(npm install *)",
+      "Bash(npm view *)",
+      "Bash(npm ls *)",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const ai = require\\('./node_modules/ai'\\); console.log\\(Object.keys\\(ai\\).filter\\(k => k.toLowerCase\\(\\).includes\\('append'\\) || k.toLowerCase\\(\\).includes\\('message'\\)\\)\\)\")",
+      "Bash(node -e \"const ai = require\\('./node_modules/ai'\\); const keys = Object.keys\\(ai\\); console.log\\(keys.filter\\(k => k === 'tool' || k.startsWith\\('Tool'\\)\\)\\)\")",
+      "Bash(npm test *)",
+      "Bash(npm list *)",
+      "Bash(npm show *)"
+    ]
+  }
+}
